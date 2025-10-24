@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-bg: #F9FAFB;
+  --color-text: #111827;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  @apply bg-[var(--color-bg)] text-[var(--color-text)] antialiased;
+  font-family: "InterVariable", "Inter", "Roboto", ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+}
+
+/***************************************************
+  Components
+***************************************************/
+
+.container-page {
+  @apply max-w-[1400px] mx-auto px-6 py-6;
+}
+
+.card {
+  @apply bg-white rounded-lg shadow-card;
+}
+
+.card-body {
+  @apply p-6;
+}
+
+.badge {
+  @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium;
+}
+
+.badge-success { @apply bg-green-100 text-success; }
+.badge-warning { @apply bg-amber-100 text-warning; }
+.badge-error { @apply bg-red-100 text-error; }
+.badge-info { @apply bg-indigo-100 text-primary; }
